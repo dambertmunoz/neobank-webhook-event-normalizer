@@ -1,0 +1,11 @@
+[project]
+name = "neobank-webhook-event-normalizer"
+version = "0.1.0"
+description = "Provider-agnostic webhook event normalizer for neobank backends"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Dambert Munoz", email = "dmsantillana2705@gmail.com" }]
+license = "MIT"
+
+[tool.unittest]
+start-dir = "tests"
